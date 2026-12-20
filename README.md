@@ -182,6 +182,7 @@ This project uses GitHub Actions for continuous integration and deployment:
   - **Publish job**: Deploys to GitHub Pages
     - Builds production website
     - Automatically deploys to GitHub Pages at `/foretoken/`
+  - **Branch ruleset**: `main` requires green `renovate-verify`, `lint`, `type-check`, `format-check`, `test` and `build` checks ([johnsyweb/github-infra](https://github.com/johnsyweb/github-infra) ruleset). `GITHUB_TOKEN` cannot bypass that ruleset on this user-owned account, so the release job pushes over SSH with the write deploy key titled `semantic-release` (Actions secret `RELEASE_DEPLOY_KEY`). Keep only that write key, because every write deploy key inherits the bypass.
 
 - **Dependencies**: [Renovate](https://docs.renovatebot.com/) via [johnsyweb/renovate-config](https://github.com/johnsyweb/renovate-config); membership in [johnsyweb/github-infra](https://github.com/johnsyweb/github-infra). See [ADR 0002](docs/adr/0002-renovate-for-dependency-updates.md). Local within-range bumps: `mise run update-deps`.
 
