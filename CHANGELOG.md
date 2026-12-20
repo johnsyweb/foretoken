@@ -1,3 +1,9 @@
+## [1.7.4](https://github.com/johnsyweb/foretoken/compare/v1.7.3...v1.7.4) (2026-12-20)
+
+### Bug Fixes
+
+* **ci:** align packageManager with the aube version pinned in mise ([46dadcf](https://github.com/johnsyweb/foretoken/commit/46dadcfb276de161f1dc1527d7a6fe139d9f0eb3))
+
 ## [1.7.3](https://github.com/johnsyweb/foretoken/compare/v1.7.2...v1.7.3) (2026-12-20)
 
 ### Bug Fixes
