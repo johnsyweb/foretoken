@@ -108,6 +108,17 @@ jobs:
           path: ./dist
           retention-days: 1
 
+  # Branch ruleset requires renovate-verify. aube-lock publishes it on renovate/**
+  # pushes; this job covers every other pull request. Required jobs above must
+  # still run on Renovate PRs: GitHub counts a skipped check as passing.
+  renovate-verify:
+    needs: [lint, type-check, format-check, test, build]
+    if: github.event_name == 'pull_request' && !startsWith(github.head_ref, 'renovate/')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Non-Renovate merge gate
+        run: echo "CI jobs green; renovate-verify satisfied for non-Renovate PRs."
+
   # Release - only on main branch push
   release:
     needs: build
