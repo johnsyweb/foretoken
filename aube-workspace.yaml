@@ -8,10 +8,13 @@ allowBuilds:
 overrides:
   minimatch: ">=11.0.1"
   glob: ">=14.0.2"
-# Security bumps younger than the cooling window (remove once aged in).
+# Security bumps (and the new transitive dependencies of minimatch and glob)
+# younger than the cooling window (remove once aged in).
 minimumReleaseAgeExclude:
   - minimatch
   - glob
+  - path-scurry
+  - "@isaacs/nonrecursive-glob-match"
 # playwright resolution can select a chromium-bidi release without trusted-publisher
 # evidence (same fleet exception as tampermonkey-parkrun).
 trustPolicyExclude:
