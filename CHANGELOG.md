@@ -1,3 +1,12 @@
+## [1.7.3](https://github.com/johnsyweb/foretoken/compare/v1.7.2...v1.7.3) (2026-12-20)
+
+### Bug Fixes
+
+* **ci:** exempt new minimatch and glob dependencies from the release age gate ([0dd0546](https://github.com/johnsyweb/foretoken/commit/0dd0546d9d6919f97d4ecd0b4fd1efb398f0ccad))
+* **ci:** run on Node 26 as semantic-release 26 requires >=26.13 ([708f3af](https://github.com/johnsyweb/foretoken/commit/708f3af09ded68711e2fd2c625818a41085e4197))
+* **deps:** pin typescript to 6.x for ts-jest compatibility ([2f89671](https://github.com/johnsyweb/foretoken/commit/2f89671dee76fa9b4c9c012bc42c765e9002e356))
+* **seo:** shorten the meta description to under 160 characters ([59cedfa](https://github.com/johnsyweb/foretoken/commit/59cedfae89bc7c461af1b22588fcaf407c965f14))
+
 ## [1.7.2](https://github.com/johnsyweb/foretoken/compare/v1.7.1...v1.7.2) (2026-06-23)
 
 
