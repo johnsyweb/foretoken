@@ -1,3 +1,9 @@
+## [1.7.5](https://github.com/johnsyweb/foretoken/compare/v1.7.4...v1.7.5) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** override parse5 to 8.1.1 for GHSA-wp8c-jm64-5g84 ([247e7c5](https://github.com/johnsyweb/foretoken/commit/247e7c5dac51d7ae5da1ead25dc9229341392cab))
+
 ## [1.7.4](https://github.com/johnsyweb/foretoken/compare/v1.7.3...v1.7.4) (2026-12-20)
 
 ### Bug Fixes
