@@ -6,6 +6,7 @@ allowBuilds:
   esbuild: true
   unrs-resolver: true
 overrides:
+  "parse5@>=7.0.0 <8.1.1": ">=8.1.1"
   minimatch: ">=11.0.1"
   glob: ">=14.0.2"
 # Security bumps (and the new transitive dependencies of minimatch and glob)
