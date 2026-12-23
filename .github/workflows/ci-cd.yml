@@ -33,6 +33,9 @@ jobs:
         with:
           install: true
 
+      - name: Audit
+        run: ./script/audit
+
       - name: Lint
         run: aube run lint
 
