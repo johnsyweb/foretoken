@@ -1,3 +1,9 @@
+## [1.7.6](https://github.com/johnsyweb/foretoken/compare/v1.7.5...v1.7.6) (2027-01-02)
+
+### Bug Fixes
+
+* **deps:** bump glob and minimatch past newly published advisories ([8db5359](https://github.com/johnsyweb/foretoken/commit/8db5359c38efdce2f921f0eaeccaffd559581af0))
+
 ## [1.7.5](https://github.com/johnsyweb/foretoken/compare/v1.7.4...v1.7.5) (2026-12-21)
 
 ### Bug Fixes
