@@ -7,8 +7,8 @@ allowBuilds:
   unrs-resolver: true
 overrides:
   "parse5@>=7.0.0 <8.1.1": ">=8.1.1"
-  minimatch: ">=11.0.1"
-  glob: ">=14.0.2"
+  minimatch: ">=11.0.25"
+  glob: ">=15.0.5"
 # Security bumps (and the new transitive dependencies of minimatch and glob)
 # younger than the cooling window (remove once aged in).
 minimumReleaseAgeExclude:
