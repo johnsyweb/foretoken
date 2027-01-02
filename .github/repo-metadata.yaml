@@ -1,0 +1,10 @@
+description: parkrun finish token generator for when events run out of physical tokens
+homepage: "https://www.johnsy.com/foretoken/"
+topics:
+  - barcode
+  - barcode-generator
+  - parkrun
+  - parkrun-finish-tokens
+  - parkrun-volunteers
+  - qrcode
+  - qrcode-generator
